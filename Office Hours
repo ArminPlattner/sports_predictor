@@ -1,0 +1,7 @@
+one hot encoding per hometeam and away team
+FTR estrarre e anche one hot multilabel con scikit learn labelencoder
+38 + 38 nuove colonne, barca_home, barca_away,....
+data
+
+for balanced data, f1 is best for 
+- 
